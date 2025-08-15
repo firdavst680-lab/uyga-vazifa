@@ -1,0 +1,6 @@
+.dip{
+    height: 100hv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
